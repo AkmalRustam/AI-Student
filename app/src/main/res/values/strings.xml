@@ -1,0 +1,35 @@
+<resources>
+    <!--MAIN-->
+    <string name="app_name">AI Student</string>
+    <string name="welcome_to_ai_student">Welcome to AI Student</string>
+    <string name="ma_lumotlarni_to_liq_kiriting">Ma\'lumotlarni to\'liq kiriting!</string>
+    <string name="rejalar_generatsiya_qilindi">Rejalar generatsiya qilindi</string>
+    <string name="kirish_qismi_generatsiya_qilindi">Kirish qismi generatsiya qilindi</string>
+    <string name="reja_uchun_ma_lumot_generatsiya_qilindi">%1$d-reja uchun generatsiya qilindi</string>
+    <string name="xulosa_qismi_generatsiya_qilindi">Xulosa qismi generatsiya qilindi.</string>
+    <string name="adabiyotlar_ro_yxati_generatsiya_qilindi">Foydalanilgan adabiyotlar qismi generatsiya qilindi.</string>
+    <string name="hujjat_muvaffaqiyatli_yaratildi">Hujjat muvaffaqiyatli yaratildi</string>
+
+    <!--UZ-->
+    <string name="plan_prompt">Fan: \"%1$s\", Mavzu: \"%2$s\"\n%3$s uchun O\'zbek tilida, lotin harfida %4$d ta banddan iborat asosiy qism rejasini tuz.\nJavobda sarlavha yoki izohlarsiz, faqat raqamlangan ro\'yxatni o\'zini taqdim et.</string>
+    <string name="intro_prompt">Fan: \"%1$s\", Mavzu: \"%2$s\"\n%3$s uchun O\'zbek tilida, lotin harfida taxminan %4$d so\'zdan iborat kirish qismining matnini yoz.\nJavobda sarlavha, izoh yoki Markdown belgilarisiz (*, #) faqat sof matnni yoz.</string>
+    <string name="main_part_prompt">Mavzu: \"%1$s\", Reja bandi: \"%2$s\"\nUshbu reja bandini O\'zbek tilida, lotin harfida taxminan %3$d so\'zdan iborat hajmda to\'liq yoritib ber.\nJavobda sarlavha, izoh yoki Markdown belgilarisiz (*, #) faqat sof matnni yoz.</string>
+    <string name="conclusion_prompt">Mavzu: \"%1$s\"\nYozilgan %2$s uchun O\'zbek tilida, lotin harfida taxminan %3$d so\'zdan iborat xulosa qismini yoz.\nJavobda sarlavha, izoh yoki Markdown belgilarisiz (*, #) faqat sof matnni yoz.</string>
+    <string name="literature_prompt">Mavzu: \"%1$s\"\nShu mavzu bo\'yicha O\'zbek tilida, lotin harfida 7 ta ilmiy adabiyotlar ro\'yxatini O\'zbekiston standartlari asosida tuz.\nJavobda sarlavha yoki izohlarsiz, faqat raqamlangan ro\'yxatni o\'zini taqdim et.</string>
+
+    <string name="doc_header_plan">Reja</string>
+    <string name="doc_header_intro">Kirish</string>
+    <string name="doc_header_conclusion">Xulosa</string>
+    <string name="doc_header_literature">Foydalanilgan adabiyotlar</string>
+    <string name="uz_lotin">UZ(Lotin)</string>
+    <string name="qr_latin">QR(Latin)</string>
+    <string name="ru">RU</string>
+    <string name="subject_name">Subject name</string>
+    <string name="topic_name">Topic name</string>
+    <string name="main_topics_count">Main topics count</string>
+    <string name="sheets_count">Sheets count</string>
+    <string name="generation">Generation</string>
+
+    <!--RU-->
+    <!--QR-->
+</resources>
